@@ -35,16 +35,11 @@ pub fn main() void {
     // at compile time.
     //
     // Please fix this to loop once per "instruction":
-    inline while (i < instructions.len) : (i += 3) {
+    ??? (i < instructions.len) : (???) {
 
         // This gets the digit from the "instruction". Can you
         // figure out why we subtract '0' from it?
         const digit = instructions[i + 1] - '0';
-        const digit2 = comptime (instructions[i + 1]);
-
-        //TODO: SVT coerce into char? let's see what happens if I leave it out
-        print("digit: {s} {u}\n", .{ @typeName(@TypeOf(digit)), digit });
-        print("digit2: {s} {u}\n", .{ @typeName(@TypeOf(digit2)), digit2 });
 
         // This 'switch' statement contains the actual work done
         // at runtime. At first, this doesn't seem exciting...

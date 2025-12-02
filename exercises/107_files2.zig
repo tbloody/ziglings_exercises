@@ -2,7 +2,7 @@
 // Prerequisite :
 //    - exercise/106_files.zig, or
 //    - create a file {project_root}/output/zigling.txt
-//      with content `It's zigling time!`(18 byte total)
+//      with content `It's zigling time!`(18 bytes total)
 //
 // Now there's no point in writing to a file if we don't read from it, am I right?
 // Let's write a program to read the content of the file that we just created.
@@ -33,7 +33,7 @@ pub fn main() !void {
     // initialize an array of u8 with all letter 'A'
     // we need to pick the size of the array, 64 seems like a good number
     // fix the initialization below
-    var content = [_]u8{'A'} ** 64;
+    var content = ['A']*64;
     // this should print out : `AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA`
     std.debug.print("{s}\n", .{content});
 
@@ -41,12 +41,12 @@ pub fn main() !void {
     // can you go here to find a way to read the content?
     // https://ziglang.org/documentation/master/std/#std.fs.File
     // hint: you might find two answers that are both valid in this case
-    const bytes_read = try file.readAll(&content);
+    const bytes_read = zig_read_the_file_or_i_will_fight_you(&content);
 
     // Woah, too screamy. I know you're excited for zigling time but tone it down a bit.
     // Can you print only what we read from the file?
     std.debug.print("Successfully Read {d} bytes: {s}\n", .{
         bytes_read,
-        content[0..bytes_read], // change this line only
+        content, // change this line only
     });
 }

@@ -6,9 +6,5 @@ steps:
       - sh ./patches/eowyn.sh
     when:
       event: [pull_request, push, cron]
-<<<<<<< HEAD
       branch: main
       cron: daily*
-=======
-      cron: daily*
->>>>>>> 684c76b (init)

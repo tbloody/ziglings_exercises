@@ -42,6 +42,7 @@ pub fn main() void {
     //
     // Feel free to run this program without adding Zump. What does
     // it do and why?
+
     chars[1] = Character{
         .role = Role.bard,
         .gold = 10,

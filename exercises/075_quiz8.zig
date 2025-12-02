@@ -49,8 +49,7 @@ const Path = struct {
 //
 // Please fill in the body of this function!
 fn makePath(from: *Place, to: *Place, dist: u8) Path {
-    //TODO: disabled because I might want to revisit this for the bonus exercise
-    //    return Path{ .from = from, .to = to, .dist = dist };
+
 }
 
 // Using our new function, these path definitions take up considerably less
