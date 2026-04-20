@@ -1,5 +1,10 @@
+<<<<<<< HEAD
 --- exercises/082_anonymous_structs3.zig	2026-02-27 13:05:46
 +++ answers/082_anonymous_structs3.zig	2026-02-27 13:07:22
+=======
+--- exercises/082_anonymous_structs3.zig	2025-03-14 16:41:17.892873287 +0200
++++ answers/082_anonymous_structs3.zig	2025-03-14 16:40:56.043829543 +0200
+>>>>>>> 684c76b (init)
 @@ -82,14 +82,14 @@
      //         @typeInfo(Circle).@"struct".fields
      //
@@ -17,9 +22,15 @@
          // 3. Print the field's name, type, and value.
          //
          //     Each 'field' in this loop is one of these:
+<<<<<<< HEAD
 @@ -123,9 +123,9 @@
          // for declarations. If it's a value, it looks for data.
          //
+=======
+@@ -119,9 +119,9 @@
+         //
+         // The first field should print as: "0"(bool):true
+>>>>>>> 684c76b (init)
          print("\"{s}\"({any}):{any} ", .{
 -            field.???,
 -            field.???,

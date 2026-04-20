@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 #!/bin/sh
+=======
+#!/bin/bash
+>>>>>>> 684c76b (init)
 #
 #     "I will be a shieldmaiden no longer,
 #      nor vie with the great Riders, nor

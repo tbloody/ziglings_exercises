@@ -12,10 +12,17 @@ the current Zig snapshot, setup a copy of Ziglings, and knows
 common language building blocks (if/then/else, loops, and
 functions) is ready for Ziglings.
 
+<<<<<<< HEAD
 Zigling's excercises are self-contained. If you can't solve
 an exercise from the information you've gleaned so far from
 Ziglings, then the exercise probably needs some additional work.
 Please file an issue!
+=======
+Ziglings is intended to be completely self-contained. If you
+can't solve an exercise from the information you've gleaned so
+far from Ziglings, then the exercise probably needs some
+additional work. Please file an issue!
+>>>>>>> 684c76b (init)
 
 If an example doesn't match a description or if something is
 unclear, please file an issue!
@@ -38,6 +45,7 @@ Feel free to submit new exercises but please understand that they
 may be heavily edited or rejected entirely if we feel they don't
 fit for one reason or another.
 
+<<<<<<< HEAD
 
 ## AI-Generated Content
 
@@ -55,6 +63,8 @@ If we suspect a contribution is primarily AI-generated, we will
 close it.
 
 
+=======
+>>>>>>> 684c76b (init)
 ## Platforms and Zig Versions
 
 
@@ -69,8 +79,11 @@ If you run into an error in Ziglings caused by breaking changes
 in the latest development build of Zig, that's a new bug in
 Ziglings. Please file an issue...or make a pull request!
 
+<<<<<<< HEAD
 For the latter, also read "The Secrets” section.
 
+=======
+>>>>>>> 684c76b (init)
 
 ## Formatting
 
@@ -108,6 +121,7 @@ contribution for any other purpose.
 
 If you want to peek at the secrets, take a look at the `patches/`
 directory.
+<<<<<<< HEAD
 
 Every Ziglings exercise contains mistakes on purpose.
 To keep our automated tests happy, each exercise also
@@ -128,3 +142,5 @@ Double-check everything by asking the magical Eowyn:
 If all tests pass: You are done!
 
 Don’t forget to commit the patch file.
+=======
+>>>>>>> 684c76b (init)

@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 #!/bin/sh
+=======
+#!/bin/bash
+>>>>>>> 684c76b (init)
 #
 #    "How do you pick up the threads of an old life?
 #     How do you go on, when in your heart you begin

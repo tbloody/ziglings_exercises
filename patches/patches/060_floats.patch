@@ -1,10 +1,16 @@
+<<<<<<< HEAD
 --- exercises/060_floats.zig	2026-04-03 14:40:17.582344768 +0200
 +++ answers/060_floats.zig	2026-04-03 14:49:26.997886326 +0200
+=======
+--- exercises/060_floats.zig	2025-03-03 20:23:40.255443963 +0400
++++ answers/060_floats.zig	2025-03-03 20:29:58.554854977 +0400
+>>>>>>> 684c76b (init)
 @@ -43,7 +43,7 @@
      //
      // We'll convert this weight from pounds to metric units at a
      // conversion of 0.453592 kg to the pound.
 -    const shuttle_weight: f16 = 0.453592 * 4480e3;
+<<<<<<< HEAD
 +    const shuttle_weight: f32 = 0.453592 * 4480e3;
  
      // By default, float values are formatted in standard decimal
@@ -18,3 +24,9 @@
  }
 
  // Floating further:
+=======
++    const shuttle_weight: f32 = 0.453592 * 4.480e3;
+ 
+     // By default, float values are formatted in scientific
+     // notation. Try experimenting with '{d}' and '{d:.3}' to see
+>>>>>>> 684c76b (init)
