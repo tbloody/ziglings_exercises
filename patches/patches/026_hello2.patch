@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 --- exercises/026_hello2.zig	2026-01-09 22:51:45.803358789 +0100
 +++ answers/026_hello2.zig	2026-01-09 22:50:46.016166527 +0100
 @@ -28,5 +28,5 @@
@@ -7,14 +6,10 @@
      // We just learned of a single statement which can accomplish this.
 -    stdout.print("Hello world!\n", .{});
 +    try stdout.print("Hello world!\n", .{});
-=======
---- exercises/026_hello2.zig	2025-07-22 09:55:51.337832401 +0200
-+++ answers/026_hello2.zig	2025-07-22 10:00:11.233348058 +0200
 @@ -23,5 +23,5 @@
      // to be able to pass it up as a return value of main().
      //
      // We just learned of a single statement which can accomplish this.
 -    stdout.interface.print("Hello world!\n", .{});
 +    try stdout.interface.print("Hello world!\n", .{});
->>>>>>> 684c76b (init)
  }

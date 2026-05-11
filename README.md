@@ -1,7 +1,3 @@
-# NB
-this is my personal clone of the ziglings, I use this to track my progress across different devices.
-For the actual project see: [ziglings on codeberg](https://codeberg.org/ziglings/exercises)
-
 # Ziglings
 
 Welcome to Ziglings! This project contains a series of tiny
@@ -50,6 +46,7 @@ Verify the installation and build number of `zig` like so:
 ```
 $ zig version
 0.17.0-dev.xxxx+xxxxxxxxx
+>>>>>>> 6cb3aa8 (reverted back to 0.14.1 because zls does not work well wit dev version)
 
 Clone this repository with Git:
 
@@ -200,7 +197,6 @@ Zig Core Language
 * [X] Interfaces
 * [X] Bit manipulation
 * [X] Working with C
-* [ ] Opaque types (anyopaque)
 * [X] Threading
 * [x] Labeled switch
 * [x] Vector operations (SIMD)
